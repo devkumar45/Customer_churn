@@ -1,0 +1,5 @@
+{
+    "model": "Gradient Boosting",
+    "threshold": 0.35,
+    "selection_method": "5-fold cross-validation, maximum F1"
+}
